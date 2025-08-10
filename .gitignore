@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+models/
+*.pyc
+tracking_logs.csv
+*.egg-info
+.env

@@ -1,0 +1,7 @@
+flask
+ultralytics
+opencv-python
+deep-sort-realtime
+numpy
+pandas
+torch       # optional if you want torch installed explicitly; ultralytics will require it

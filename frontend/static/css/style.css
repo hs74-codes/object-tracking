@@ -1,0 +1,46 @@
+:root{
+  --bg: #050506;
+  --card: #0b0b0f;
+  --muted: #9aa4b2;
+  --accent-red: #c92a2a;     /* royal red */
+  --accent-blue: #1e90ff;    /* royal blue */
+  --accent-maroon: #800000;  /* maroon */
+}
+
+body {
+  background: linear-gradient(180deg, #000204, #050506);
+  color: #e6eef6;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.navbar-brand .h5 {
+  color: var(--accent-blue);
+  letter-spacing: 0.6px;
+  font-weight: 600;
+}
+
+#video-stream {
+  max-height: 70vh;
+  border-radius: 12px;
+  border: 3px solid rgba(255,255,255,0.03);
+  background: #000;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(10,10,10,0.85), rgba(6,6,6,0.65));
+  border-radius: 12px;
+}
+
+.btn-outline-light {
+  border-color: rgba(255,255,255,0.08);
+}
+
+.video-wrap {
+  padding: 6px;
+}
+
+/* responsive */
+@media (max-width: 767px){
+  #video-stream { max-height: 50vh; }
+}
